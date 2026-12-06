@@ -297,6 +297,7 @@ OR
 ### Dataset Resources
 * [The Materials Data Facility](https://www.materialsdatafacility.org) - Over 100 TB of open materials data. #TODO list some of these in the tables above
 * [Foundry-ML](https://materialsdatafacility.org/portal) *search Foundry* - 61 structured datasets ready for download through a Python client #TODO list some of these in the tables above
+* [SpecStream Data Catalog](https://specstream.ai/data) : 13.8M+ structured CSV datasets covering global companies, patent innovators, US nonprofits, and research institutions with source URLs.
 
 ## TODO
 * Add all OpenQDC datasets https://www.openqdc.io/datasets
